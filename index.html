@@ -37,7 +37,7 @@
 
     <div class="logo">Cric<span>Stream</span></div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 2026</p>
+    <p class="updated">Last updated: December 2026</p>
 
     <h2>1. Overview</h2>
     <p>CricStream ("the app", "we", "us") is a cricket scoring and live streaming application for iOS and Android. This policy explains what data we collect, why, and how it is used.</p>
@@ -72,9 +72,15 @@
     </ul>
     <p><strong style="color:#E8EAF0">Usage &amp; Advertising Data</strong></p>
     <ul>
-      <li>Crash reports via Firebase Crashlytics (anonymised device info and stack traces only)</li>
+      <li>Crash reports, and reports of errors while connecting YouTube or going live, via Firebase Crashlytics: device model, OS version, the error and its stack trace, and your CricStream account ID (a random code, not your name or email) so a report can be matched to a support request</li>
       <li>We show ads via Google AdMob. AdMob may collect your device's advertising identifier and general device/network information to serve and measure ads, per <a href="https://policies.google.com/technologies/ads" style="color:#00E5A0">Google's advertising policies</a>. You can limit ad personalisation in your device's ad settings.</li>
       <li>App usage statistics via Firebase Analytics: app events such as how many people reach each step before going live, with device type, OS version and an app instance identifier. We do not send it your name, email, phone numbers or match data.</li>
+    </ul>
+    <p id="diagnostics"><strong style="color:#E8EAF0">Diagnostics &amp; Support</strong></p>
+    <ul>
+      <li><strong>Diagnostic records</strong> — when connecting YouTube or going live fails, or a live stream drops, the app sends us a short record of what happened: the step that failed, the error code and message, the time, your app version, phone model, OS version, connection type (Wi-Fi or mobile data) and the match it was for. It is linked to your account so we can help when you contact us. Stream keys, sign-in tokens and streaming server addresses are removed on your phone before anything is sent. These records are deleted after 90 days, or straight away when you delete your account.</li>
+      <li><strong>Screenshots</strong> — when you report a problem in the app you can attach up to three screenshots. They are stored privately, seen only by the CricStream team, and used only to answer you. The report also carries your Support ID, app version, phone model, connection type and the last few things you did in the app. Screenshots are deleted when you delete your account.</li>
+      <li><strong>WhatsApp and email</strong> — if you contact us there, that conversation is also handled by WhatsApp or your email provider under their own privacy policies. We only use it to answer you.</li>
     </ul>
 
     <h2>3. How We Use Your Data</h2>
@@ -86,6 +92,7 @@
       <li>Create and manage YouTube Live broadcasts on your behalf when you tap "Go Live"</li>
       <li>Display a live score overlay on your YouTube stream</li>
       <li>Diagnose crashes, improve app stability, and understand which features are used</li>
+      <li>Answer your support requests, and find out why connecting YouTube or going live failed for you</li>
     </ul>
 
     <h2>4. YouTube API Usage</h2>
@@ -109,7 +116,7 @@
 
     <h2>5. Data Storage &amp; Security</h2>
     <ul>
-      <li>All match data is stored in Supabase (hosted on AWS, eu-west region)</li>
+      <li>All match data is stored in Supabase (hosted on AWS, Asia Pacific (Tokyo) region)</li>
       <li>Access is controlled by Row-Level Security. Matches and tournaments you make public can be seen by other CricStream users; private ones only by you and the people you share them with. Only you, or a scorer you assign, can change your matches</li>
       <li>Google OAuth tokens are stored in the device's encrypted secure storage (iOS Keychain / Android Keystore)</li>
       <li>We do not sell, rent, or share your personal data with third parties</li>
@@ -120,11 +127,12 @@
       <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
       <tr><td>Supabase</td><td>Database &amp; Authentication</td><td><a href="https://supabase.com/privacy">supabase.com/privacy</a></td></tr>
       <tr><td>Google / YouTube</td><td>Sign-In &amp; Live Streaming</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
-      <tr><td>Firebase Crashlytics</td><td>Crash reporting</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+      <tr><td>Firebase Crashlytics</td><td>Crash and error reporting</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
       <tr><td>Firebase Analytics</td><td>App usage statistics</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
       <tr><td>Expo push service</td><td>Delivering notifications</td><td><a href="https://expo.dev/privacy">expo.dev/privacy</a></td></tr>
       <tr><td>Firebase Cloud Messaging</td><td>Delivering notifications</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
       <tr><td>Google AdMob</td><td>In-app advertising</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
+      <tr><td>WhatsApp</td><td>Support chats you choose to start</td><td><a href="https://www.whatsapp.com/legal/privacy-policy">whatsapp.com/legal/privacy-policy</a></td></tr>
     </table>
 
     <h2 id="phone">7. Phone Numbers in Tournaments</h2>
@@ -143,9 +151,9 @@
     <h2 id="delete">9. Deleting Your Account</h2>
     <p><strong>In the app:</strong> open <strong>Profile &rarr; Delete account</strong> and confirm twice. Deletion happens immediately and cannot be undone.</p>
     <p><strong>Without the app:</strong> email <a href="mailto:privacy@thecricstream.com?subject=Account%20deletion%20request">privacy@thecricstream.com</a> from the address your account uses, with the subject &ldquo;Account deletion request&rdquo;. We action these within 7 business days.</p>
-    <p><strong>Deleted straight away:</strong> your login and password, your name, email address and profile photo, your push tokens and notifications, the matches you follow or have pinned, and &mdash; on tournaments you organise &mdash; your contact name and phone number and the captains&rsquo; phone numbers you added.</p>
+    <p><strong>Deleted straight away:</strong> your login and password, your name, email address and profile photo, your push tokens and notifications, the matches you follow or have pinned, your diagnostic records and any screenshots you attached to a report, and &mdash; on tournaments you organise &mdash; your contact name and phone number and the captains&rsquo; phone numbers you added.</p>
     <p><strong>Kept:</strong> the scorecards of matches you scored &mdash; scores, overs and the ball-by-ball record &mdash; along with the teams and squads in them, and the tournaments you organised. A match is shared by everyone who played in and followed it, so it is not erased when one person leaves. It is unlinked from you instead: your name no longer appears on it, nobody can edit it afterwards, and nothing ties it back to your account. Your name may still appear in a team line-up, because that was entered as part of the team rather than as part of your account.</p>
-    <p>Anonymised match data is kept for as long as the match record exists. Crash reports already sent to Firebase Crashlytics are anonymous and expire on Google&rsquo;s own schedule.</p>
+    <p>Feedback messages you sent are kept without your name, so we can still fix what they reported. Anonymised match data is kept for as long as the match record exists. Crash and error reports already sent to Firebase Crashlytics expire on Google&rsquo;s own schedule.</p>
 
     <h2>10. Children's Privacy</h2>
     <p>CricStream is not directed at children under 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided personal information, contact us and we will delete it promptly.</p>
