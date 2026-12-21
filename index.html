@@ -60,8 +60,8 @@
     </ul>
     <p><strong style="color:#E8EAF0">YouTube / Google Data</strong></p>
     <ul>
-      <li>Google OAuth access token — stored on-device only, never on our servers</li>
-      <li>YouTube live stream RTMP configuration — stored encrypted on-device</li>
+      <li>Your Google sign-in token — kept only on your device, never on our servers</li>
+      <li>Your YouTube stream settings — kept encrypted on your device</li>
       <li>We do <strong>not</strong> store your YouTube credentials or access any YouTube content beyond what is needed to create and manage your live streams</li>
     </ul>
     <p><strong style="color:#E8EAF0">Device Permissions</strong></p>
@@ -72,9 +72,9 @@
     </ul>
     <p><strong style="color:#E8EAF0">Usage &amp; Advertising Data</strong></p>
     <ul>
-      <li>Crash reports, and reports of errors while connecting YouTube or going live, via Firebase Crashlytics: device model, OS version, the error and its stack trace, and your CricStream account ID (a random code, not your name or email) so a report can be matched to a support request</li>
-      <li>We show ads via Google AdMob. AdMob may collect your device's advertising identifier and general device/network information to serve and measure ads, per <a href="https://policies.google.com/technologies/ads" style="color:#00E5A0">Google's advertising policies</a>. You can limit ad personalisation in your device's ad settings.</li>
-      <li>App usage statistics via Firebase Analytics: app events such as how many people reach each step before going live, with device type, OS version and an app instance identifier. We do not send it your name, email, phone numbers or match data.</li>
+      <li>Crash reports, and reports of errors while connecting YouTube or going live, through Google&rsquo;s crash reporting service: device model, OS version, the error and its stack trace, and your CricStream account ID (a random code, not your name or email) so a report can be matched to a support request</li>
+      <li>We show ads served by Google. Google may collect your device's advertising identifier and general device/network information to serve and measure ads, per <a href="https://policies.google.com/technologies/ads" style="color:#00E5A0">Google's advertising policies</a>. You can limit ad personalisation in your device's ad settings.</li>
+      <li>App usage statistics, through Google&rsquo;s app analytics service: app events such as how many people reach each step before going live, with device type, OS version and an app instance identifier. We do not send it your name, email, phone numbers or match data.</li>
     </ul>
     <p id="diagnostics"><strong style="color:#E8EAF0">Diagnostics &amp; Support</strong></p>
     <ul>
@@ -86,7 +86,7 @@
     <h2>3. How We Use Your Data</h2>
     <ul>
       <li>Provide core app functionality: ball-by-ball scoring, scorecards, live streaming</li>
-      <li>Sync your match data across sessions via Supabase</li>
+      <li>Keep your match data in sync across your devices and sessions</li>
       <li>Show tournament contact numbers only to the people described in <a href="#phone" style="color:#00E5A0">Phone Numbers in Tournaments</a></li>
       <li>Send the notifications you choose</li>
       <li>Create and manage YouTube Live broadcasts on your behalf when you tap "Go Live"</li>
@@ -96,16 +96,16 @@
     </ul>
 
     <h2>4. YouTube API Usage</h2>
-    <p>CricStream uses the YouTube Data API v3 to:</p>
+    <p>CricStream uses YouTube API Services to:</p>
     <ul>
       <li>Create a live broadcast on your YouTube channel when you start a stream</li>
-      <li>Bind that broadcast to your RTMP stream endpoint</li>
-      <li>Transition the broadcast to live / complete status</li>
+      <li>Send your camera&rsquo;s video to that broadcast</li>
+      <li>Start the broadcast, and end it when you stop</li>
     </ul>
     <p>We request only the minimum YouTube permissions necessary. Your YouTube data is used solely to operate the live streaming feature you explicitly initiate. We do not read, store, or analyse any other YouTube content from your account.</p>
     <p><strong style="color:#E8EAF0">Google user data: what we access, keep and share</strong></p>
     <ul>
-      <li><strong>What we access:</strong> with your permission (scope <code>https://www.googleapis.com/auth/youtube</code>), CricStream creates a live stream and a live broadcast on your own YouTube channel when you tap Go Live, starts it, reads its live viewer count, and ends it when you stop. Right after you connect, it also creates a private test broadcast and deletes it straight away, to check that your channel can go live. Google Sign-In also returns your Google account&rsquo;s name and email address, which stay on your device.</li>
+      <li><strong>What we access:</strong> with your permission (&ldquo;Manage your YouTube account&rdquo;, as Google shows it when you connect), CricStream creates a live stream and a live broadcast on your own YouTube channel when you tap Go Live, starts it, reads its live viewer count, and ends it when you stop. Right after you connect, it also creates a private test broadcast and deletes it straight away, to check that your channel can go live. Google Sign-In also returns your Google account&rsquo;s name and email address, which stay on your device.</li>
       <li><strong>Where it is kept:</strong> your Google sign-in token and your YouTube stream key stay in your device&rsquo;s encrypted storage and are never sent to our servers. While you are live, the YouTube video ID of your broadcast is saved with the match on our servers, so people who can see the match in CricStream can open your stream. It is cleared when you end the stream.</li>
       <li><strong>Sharing:</strong> we do not sell Google user data, share it with third parties, or use it for advertising. The ads in the app never receive YouTube data.</li>
       <li><strong>Removing it:</strong> tap Disconnect next to YouTube on the Stream tab to remove the token and stream key from your device. Deleting your CricStream account also revokes CricStream&rsquo;s access with Google. You can revoke access at any time from your Google Account (link below).</li>
@@ -116,24 +116,20 @@
 
     <h2>5. Data Storage &amp; Security</h2>
     <ul>
-      <li>All match data is stored in Supabase (hosted on AWS, Asia Pacific (Tokyo) region)</li>
-      <li>Access is controlled by Row-Level Security. Matches and tournaments you make public can be seen by other CricStream users; private ones only by you and the people you share them with. Only you, or a scorer you assign, can change your matches</li>
-      <li>Google OAuth tokens are stored in the device's encrypted secure storage (iOS Keychain / Android Keystore)</li>
+      <li>Your account and match data are kept on secure servers run by a trusted cloud hosting provider. These servers may be outside your country</li>
+      <li>Access controls decide who can see what. Matches and tournaments you make public can be seen by other CricStream users; private ones only by you and the people you share them with. Only you, or a scorer you assign, can change your matches</li>
+      <li>Your Google sign-in token is kept in your phone&rsquo;s encrypted secure storage</li>
       <li>We do not sell, rent, or share your personal data with third parties</li>
     </ul>
 
     <h2>6. Third-Party Services</h2>
     <table>
       <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
-      <tr><td>Supabase</td><td>Database &amp; Authentication</td><td><a href="https://supabase.com/privacy">supabase.com/privacy</a></td></tr>
-      <tr><td>Google / YouTube</td><td>Sign-In &amp; Live Streaming</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
-      <tr><td>Firebase Crashlytics</td><td>Crash and error reporting</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
-      <tr><td>Firebase Analytics</td><td>App usage statistics</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
-      <tr><td>Expo push service</td><td>Delivering notifications</td><td><a href="https://expo.dev/privacy">expo.dev/privacy</a></td></tr>
-      <tr><td>Firebase Cloud Messaging</td><td>Delivering notifications</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
-      <tr><td>Google AdMob</td><td>In-app advertising</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
+      <tr><td>Google / YouTube</td><td>Sign-in &amp; live streaming</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+      <tr><td>Google</td><td>Ads, crash reports &amp; app usage statistics</td><td><a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td></tr>
       <tr><td>WhatsApp</td><td>Support chats you choose to start</td><td><a href="https://www.whatsapp.com/legal/privacy-policy">whatsapp.com/legal/privacy-policy</a></td></tr>
     </table>
+    <p>We also use trusted service providers to host our servers and data, send account emails and deliver notifications. They handle data only on our behalf, to run CricStream, and may not use it for anything else.</p>
 
     <h2 id="phone">7. Phone Numbers in Tournaments</h2>
     <p>Tournament organisers can add a contact phone number for themselves and for each team&rsquo;s captain. Both are optional.</p>
@@ -145,7 +141,7 @@
     <p>If an organiser added your number and you want it removed, ask the organiser or email <a href="mailto:privacy@thecricstream.com" style="color:#00E5A0">privacy@thecricstream.com</a>. If an organiser deletes their account, their contact number and the captains&rsquo; numbers they added are erased.</p>
 
     <h2 id="notifications">8. Notifications</h2>
-    <p>If you allow notifications, we store a push token that lets the Expo push service and Firebase Cloud Messaging deliver alerts to your device, together with the notification types you choose in <strong>Settings &rarr; Notifications</strong> &mdash; for example tournament updates and alerts for matches you follow.</p>
+    <p>If you allow notifications, we store a push token that lets our notification delivery services deliver alerts to your device, together with the notification types you choose in <strong>Settings &rarr; Notifications</strong> &mdash; for example tournament updates and alerts for matches you follow.</p>
     <p>The token is deleted when you sign out or delete your account. You can turn notifications off at any time in the app or in your device settings.</p>
 
     <h2 id="delete">9. Deleting Your Account</h2>
@@ -153,7 +149,7 @@
     <p><strong>Without the app:</strong> email <a href="mailto:privacy@thecricstream.com?subject=Account%20deletion%20request">privacy@thecricstream.com</a> from the address your account uses, with the subject &ldquo;Account deletion request&rdquo;. We action these within 7 business days.</p>
     <p><strong>Deleted straight away:</strong> your login and password, your name, email address and profile photo, your push tokens and notifications, the matches you follow or have pinned, your diagnostic records and any screenshots you attached to a report, and &mdash; on tournaments you organise &mdash; your contact name and phone number and the captains&rsquo; phone numbers you added.</p>
     <p><strong>Kept:</strong> the scorecards of matches you scored &mdash; scores, overs and the ball-by-ball record &mdash; along with the teams and squads in them, and the tournaments you organised. A match is shared by everyone who played in and followed it, so it is not erased when one person leaves. It is unlinked from you instead: your name no longer appears on it, nobody can edit it afterwards, and nothing ties it back to your account. Your name may still appear in a team line-up, because that was entered as part of the team rather than as part of your account.</p>
-    <p>Feedback messages you sent are kept without your name, so we can still fix what they reported. Anonymised match data is kept for as long as the match record exists. Crash and error reports already sent to Firebase Crashlytics expire on Google&rsquo;s own schedule.</p>
+    <p>Feedback messages you sent are kept without your name, so we can still fix what they reported. Anonymised match data is kept for as long as the match record exists. Crash and error reports already sent to Google&rsquo;s crash reporting service expire on Google&rsquo;s own schedule.</p>
 
     <h2>10. Children's Privacy</h2>
     <p>CricStream is not directed at children under 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided personal information, contact us and we will delete it promptly.</p>
